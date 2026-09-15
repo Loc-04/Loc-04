@@ -9,7 +9,7 @@
 ### 🌼 About Me
 
 - 🎓 **Software Engineering Major** (CMU Standard) at **DTU**
-- 💼 Interned as  **Data Engineer** at **NashTech**
+- 💼 Interned as  **Data Engineer** at **NashTech** , Working as **Service Engineer** at **AvePoint**
 - 🔭 Interested in **Data Engineering, System Architecture & AI**
 - ⚡ Fun fact: I enjoy system design and architecture more than writing code.
 
